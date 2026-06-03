@@ -1,0 +1,14 @@
+name: 'Community Engagement Bot'
+description: 'GitHub DiscussionsやIssuesでの質問対応・FAQ自動返信を行うボット'
+author: 'hihutuka'
+inputs:
+  github-token:
+    description: 'GitHub Token'
+    required: true
+  faq-path:
+    description: 'Path to FAQ config'
+    required: false
+    default: '.github/faq.yml'
+runs:
+  using: 'node20'
+  main: 'src/index.js'
